@@ -11,7 +11,7 @@ Instead of writing long instructions manually, this project asks you the right q
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/prompt-factory-ui.git
+git clone https://github.com/maheshBawa/prompt-factory-ui.git
 cd prompt-factory-ui
 
 # Install dependencies
